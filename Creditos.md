@@ -5,4 +5,4 @@ COLLECTION: Zest Interface Icons
 LICENSE: MIT License
 AUTHOR: zest
 
-Teste
+Teste 2
